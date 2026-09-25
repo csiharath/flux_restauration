@@ -1,0 +1,23 @@
+# conda env create -f environment.yml
+# conda activate flux-restoration
+#
+# GLPK is installed via conda-forge (swiglpk bindings) to provide an
+# open-source solver usable without a license (model.solver = "glpk").
+# Gurobi is still needed for realistically sized models (free academic
+# license); gurobipy is listed under pip below, comment it out if unused.
+name: flux-restoration
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - seaborn>=0.13
+  - tqdm>=4.65
+  - pyyaml>=6.0
+  - swiglpk        # GLPK bindings used by cobra/optlang for the open-source solver
+  - pytest
+  - pip:
+      - cobra>=0.29
+      - gurobipy>=11.0   # comment if no Gurobi license is available

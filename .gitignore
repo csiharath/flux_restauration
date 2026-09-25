@@ -1,0 +1,30 @@
+# Large models and data (host elsewhere: Zenodo, lab storage...)
+data/models/*
+!data/models/.gitkeep
+
+# Generated results
+results/*
+!results/.gitkeep
+
+# Local config
+config.yaml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Solver
+gurobi.log
+*.log
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

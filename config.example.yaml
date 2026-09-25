@@ -1,0 +1,14 @@
+# Copy to config.yaml (gitignored) and adapt to local paths/values.
+# Not automatically read by run_restoration.py yet: serves as a record of
+# the parameters used, to be loaded via a future --config flag if needed.
+
+model_path: data/Mitocore_mouse_calpain_65.xml
+target_rxn: OF_ATP_MitoCore
+target_value: 45.4
+default_bound: 100
+n: 1000
+solver: gurobi
+mip_gap: 1.0e-5
+threads: 12
+filtering: false
+output: results/solution_sets.csv
